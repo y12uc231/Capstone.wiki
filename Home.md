@@ -1,0 +1,29 @@
+# SemSyn : Punch Liner 
+
+## Introduction
+
+The project is about one of the emerging areas in artificial intelligence where we are looking for a better and smarter way of interacting with computers. With the emergence of several chatbots such as [Alexa](https://www.alexa.com/), [Siri](https://www.apple.com/ios/siri/), [Cortana](https://support.microsoft.com/en-us/help/17214/windows-10-what-is), [Bixby](http://www.samsung.com/global/galaxy/apps/bixby/), [Jibo](https://www.jibo.com/) and many others in the last few years is enough to understand the requirement of the market. However, there hasn't beeen a chatbot which is more social, as we like to say "human-like", and the target of this project is to come up with different ways of adding more "life" to the chat bot by making interactions smoother and fluent.
+
+* Deep Learning
+There has been  
+
+* Related Work
+
+## Architecture 
+
+## Outputs 
+
+## Milestones 
+| Milestones        | Due           | Status  |
+| ------------- |:-------------:| -----:|
+| Review [Alexa 2017 Proceddings](https://developer.amazon.com/alexaprize/proceedings)     | 1 Feb | Completed on 29 Jan |
+| Designing model architecture and attain preliminary results  | 15 Feb      |   Discussed with Prof. Anatole and completed on 22 Feb |
+| Natural Language Understanding Module (Semantic Parsing) results  |    3 March    |    91% Accuracy on ATIS dataset was achieved on 10 March  |
+| Dialog State Tracker Module data collection and processing  |    14 March    |    Completed on 15 March with 150 more movie review sentences  |
+| UI Prep for chatbot  |    21 March    |    Completed on 23 March with API.AI bot  |
+| Reinforcement Learning Module  |    5 April    |    In process  |
+| End to End Training  |    20 April    |    Yet to Start  |
+|Tuning | Till graduation | Yet to Start
+
+
+
