@@ -4,8 +4,7 @@
 
 The project is about one of the emerging areas in artificial intelligence where we are looking for a better and smarter way of interacting with computers. With the emergence of several chatbots such as [Alexa](https://www.alexa.com/), [Siri](https://www.apple.com/ios/siri/), [Cortana](https://support.microsoft.com/en-us/help/17214/windows-10-what-is), [Bixby](http://www.samsung.com/global/galaxy/apps/bixby/), [Jibo](https://www.jibo.com/) and many others in the last few years is enough to understand the requirement of the market. However, there hasn't beeen a chatbot which is more social, as we like to say "human-like", and the target of this project is to come up with different ways of adding more "life" to the chat bot by making interactions smoother and fluent.
 
-* Deep Learning
-There has been  
+Most of the conversational bots created before 2012 were dominated by rule based algorithms which made it repetitive, and ineffective. However, there has been a significant improvement in these systems with the help of deep learning techniques. In a typical neural model, there are two types of model, i.e, end-to-end and modular.  
 
 * Related Work
 
