@@ -11,6 +11,26 @@ Most of the conversational bots created before 2012 were dominated by rule based
 ## Architecture 
 
 ## Outputs 
+### 1. Semantic Parser :- 
+       Utterance :  show me flight from ci0 to ci1
+       Original :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+       Prediction :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+
+       Utterance :  show me the flight that go from ci0 to ci1\\
+       Original :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+       Prediction :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+
+       Utterance :  what are the cost of morn flight from ci0 to ci1
+       Original :  lambda $0 e ( exists $1 ( and ( flight $1 ) ( during_day $1 morning:pd ) ( from $1 ci0 ) ( to $1 ci1 ) ( = ( fare $1 ) $0 ) ) )
+       Prediction :  lambda $0 e ( exists $1 ( and ( flight $1 ) ( during_day $1 morning:pd ) ( from $1 ci0 ) ( to $1 ci1 ) ( = ( fare $1 ) $0 ) ) )
+
+       Utterance :  show me the flight from ci0 to ci1\\
+       Original :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+       Prediction :  lambda $0 e ( and ( flight $0 ) ( from $0 ci0 ) ( to $0 ci1 ) )
+
+       Utterance :  ground transport in ci0
+       Original :  lambda $0 e ( and ( ground_transport $0 ) ( to_city $0 ci0 ) )
+       Prediction :  lambda $0 e ( and ( ground_transport $0 ) ( to_city $0 ci0 ) )
 
 ## Milestones 
 | Milestones        | Due           | Status  |
