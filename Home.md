@@ -31,7 +31,8 @@ Most of the conversational bots created before 2012 were dominated by rule based
        Utterance :  ground transport in ci0
        Original :  lambda $0 e ( and ( ground_transport $0 ) ( to_city $0 ci0 ) )
        Prediction :  lambda $0 e ( and ( ground_transport $0 ) ( to_city $0 ci0 ) )
-
+### 2. Conversations :- 
+![conv1](https://github.com/y12uc231/Capstone/blob/master/Screen%20Shot%202018-04-04%20at%201.29.14%20PM.png)
 ## Milestones 
 | Milestones        | Due           | Status  |
 | ------------- |:-------------:| -----:|
