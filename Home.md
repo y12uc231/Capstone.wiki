@@ -21,8 +21,8 @@ Most of the conversational bots created before 2012 were dominated by rule based
 | Dialog State Tracker Module data collection and processing  |    14 March    |    Completed on 15 March with 150 more movie review sentences  |
 | UI Prep for chatbot  |    21 March    |    Completed on 23 March with API.AI bot  |
 | Reinforcement Learning Module  |    5 April    |    In process  |
-| End to End Training  |    20 April    |    Yet to Start  |
-|Tuning | Till graduation | Yet to Start
+| End to End Training  |    20 April    |    In Process  |
+|Tuning | Till graduation | In Process
 
 
 
