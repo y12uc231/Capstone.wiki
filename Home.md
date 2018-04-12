@@ -9,7 +9,7 @@ Most of the conversational bots created before 2012 were dominated by rule based
 * Related Work
 
 ## Architecture 
-![](https://github.com/y12uc231/Capstone/blob/master/pic.png)
+![](https://github.com/y12uc231/Capstone/blob/master/Screen%20Shot%202018-04-12%20at%201.13.06%20AM.png)
 ## Outputs 
 ### 1. Semantic Parser :- 
        Utterance :  show me flight from ci0 to ci1
